@@ -1,0 +1,14 @@
+private/
+.venv/
+*.sqlite*
+*.db
+.??*cache/
+__pycache__/
+*.py[cod]
+.env*
+*.eml
+*.log
+token.json
+credentials.json
+.DS_Store
+!examples/alerts.eml
