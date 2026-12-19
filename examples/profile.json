@@ -1,0 +1,17 @@
+{
+  "name":"Alex Morgan",
+  "headline":"Backend Engineer | Java and distributed systems",
+  "email":"alex@example.invalid",
+  "phone":"+1 202 555 0147",
+  "location":"Pune, India",
+  "target":"Germany",
+  "relocate":true,
+  "sponsor":true,
+  "authorised":"Unconfirmed",
+  "years":"8",
+  "skills":["Java","Spring Boot","Kafka","REST APIs","Kubernetes","Azure","Docker","PostgreSQL","Microservices","JUnit","OAuth"],
+  "summary":"I build event-driven services for payments and logistics. I work with operations teams to keep transaction processing reliable during peak periods.",
+  "experience":"Example Systems | Senior Backend Engineer | 2021 – Present\n- Built Java and Spring Boot services to reconcile payment events and flag missing records before settlement.\n- Moved a batch import to Kafka and PostgreSQL to allow individual failed events to be replayed.\n- Deployed containerised services to Azure Kubernetes Service and added automated rollback checks.\n\nSample Freight | Software Engineer | 2018 – 2021\n- Designed REST APIs and added JUnit tests for shipment tracking workflows.",
+  "education":"BEng, Computer Science | 2018",
+  "verified":true
+}

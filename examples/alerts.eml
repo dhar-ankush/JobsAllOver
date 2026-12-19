@@ -1,0 +1,6 @@
+From: Demo <demo@example.invalid>
+Subject: Example alert (fictional IDs)
+Content-Type: text/html; charset="UTF-8"
+
+<a href="https://www.linkedin.com/comm/jobs/view/00000000000?trk=test">Backend Engineer, Payments</a>
+<a href="https://www.linkedin.com/jobs/view/00000000000">View job</a>
